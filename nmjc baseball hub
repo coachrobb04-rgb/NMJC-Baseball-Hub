@@ -1,0 +1,2 @@
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx0OapUh-1FE6OHqK3dCjobHoUajbOWu6Ycekp006PCYfmxtrKlWofzw_sA5__lsd4z7w/exec';
+const CACHE_KEY = 'nmjc_thunderbirds_hub_v6_sheet_cache';
